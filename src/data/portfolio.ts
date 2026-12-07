@@ -11,7 +11,7 @@ export const portfolio = {
   intro:
     "Desenvolvedor em formação, motivado a ser um futuro engenheiro de dados",
   about:
-    "Engenheiro de dados fullstack com foco em python, SQL, Power BI, AWS, PySpark, Databricks; Também com boa experiência em Java, JavaScript e dentre outras tecnologias. Meu foco é criar projetos de dados que sejam escaláveis, automatizados e eficientes, garantindo a alta disponibilidade e a qualidade dos dados de ponta a ponta, estou sempre em busca de conhecimento e oportunidades na área de desenvolvimento/TI!.",
+    "Estudante de Engenharia de Software (UNIVILLE, 4º semestre) e técnico em Programador de Sistemas de Informação pelo SENAI. Um ano como jovem aprendiz na Whirlpool, com evolução da área de manutenção para o desenvolvimento de sistemas internos. Projetos publicados em React, Python, Java, SQL e Power BI. Busco oportunidades de desenvolvedor de software ou dados, em Joinville ou remoto, com disponibilidade diversa.",
   
   skillGroups: [
     {
@@ -151,7 +151,7 @@ export const portfolioEn = {
   role: "Developer",
   intro: "Developer in training, motivated to become a data engineer",
   about:
-    "Full-stack data engineer with a focus on Python, SQL, Power BI, AWS, PySpark, and Databricks. I also have solid experience with Java, JavaScript, and various other technologies. My primary focus is building scalable, automated, and efficient data projects, ensuring high availability and end-to-end data quality. I am constantly seeking new knowledge and opportunities within the field of software development and IT!",
+    "Software Engineering student (UNIVILLE, 4th semester) and certified Information Systems Programmer (SENAI). Completed a one-year apprenticeship at Whirlpool, transitioning from the maintenance department to internal systems development. Projects completed using React, Python, Java, SQL, and Power BI. Seeking opportunities as a software or data developer—based in Joinville or remote—with flexible availability.",
 
   skillGroups: [
     {
