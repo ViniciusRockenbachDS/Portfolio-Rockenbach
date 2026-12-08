@@ -142,6 +142,10 @@ export const portfolio = {
     {
       title: "Udemy — MySQL Do Básico ao Avançado",
       description: "Neste curso prático de MySQL do básico ao avançado, dominei a sintaxe SQL e a estruturação de bancos de dados relacionais com foco em regras e restrições de integridade. Aprendi a construir consultas complexas utilizando múltiplos JOINs, operadores lógicos, manipulação de strings e funções agregadas com GROUP BY para análise de dados e relatórios de desempenho. Além disso, adquiri experiência na integração do MySQL com Python para automação de fluxos e na aplicação de banco de dados em sistemas completos."
+    },
+    {
+      title: "Udemy — Python Do zero a inteligência artificial",
+      description: "Neste bootcamp prático de Python do básico ao avançado, dominei os fundamentos da linguagem e a programação orientada a objetos, avançando para manipulação, análise e visualização de dados com NumPy, Pandas e Matplotlib. Aprofundei-me em aplicações práticas de Inteligência Artificial — incluindo Machine Learning com Scikit-learn, redes neurais com TensorFlow e Keras, Processamento de Linguagem Natural (NLP), Visão Computacional com OpenCV e CNNs, além de IA Generativa com Transformers. Além disso, desenvolvi projetos aplicados — como chatbots, assistentes virtuais, sistemas preditivos e automações inteligentes — com foco em modularização de código e publicação de aplicações com Streamlit."
     }
   ]
 };
@@ -280,8 +284,12 @@ export const portfolioEn = {
       description: "Your description about the Udemy course in English here..."
     },
     {
-      title: "Udemy — MySQL Do Básico ao Avançado",
+      title: "Udemy — MySQL: From Basic to Advanced",
       description: "In this practical MySQL course—covering everything from the basics to advanced topics—I mastered SQL syntax and the structuring of relational databases, with a focus on integrity rules and constraints. I learned to build complex queries using multiple JOINs, logical operators, string manipulation, and aggregate functions combined with GROUP BY for data analysis and performance reporting. Furthermore, I gained experience in integrating MySQL with Python for workflow automation and in implementing databases within full-scale systems."
+    },
+    {
+      title: "Udemy — Python: From Zero to Artificial Intelligence",
+      description: "In this hands-on Python bootcamp—covering everything from the basics to advanced topics—I mastered the fundamentals of the language and object-oriented programming, progressing to data manipulation, analysis, and visualization using NumPy, Pandas, and Matplotlib. I delved into practical applications of Artificial Intelligence, including Machine Learning with Scikit-learn, neural networks with TensorFlow and Keras, Natural Language Processing (NLP), Computer Vision with OpenCV and CNNs, and Generative AI using Transformers. Furthermore, I developed applied projects—such as chatbots, virtual assistants, predictive systems, and intelligent automations—with a focus on code modularization and the deployment of applications using Streamlit."
     }
   ]
 } as const;
