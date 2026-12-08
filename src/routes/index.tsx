@@ -344,6 +344,19 @@ function PortfolioPage() {
                   : "In this practical MySQL course—covering everything from the basics to advanced topics—I mastered SQL syntax and the structuring of relational databases, with a focus on integrity rules and constraints. I learned to build complex queries using multiple JOINs, logical operators, string manipulation, and aggregate functions combined with GROUP BY for data analysis and performance reporting. Furthermore, I gained experience in integrating MySQL with Python for workflow automation and in implementing databases within full-scale systems."}
               </p>
             </div>
+            {/* Bloco 5 */}
+            <div style={{ marginTop: '16px' }}>
+              <strong>
+                {(text as any).language === "Switch website language to English"
+                  ? "Udemy — Python Do zero a inteligência artificialdo"
+                  : "Udemy — Python: From Zero to Artificial Intelligence"}
+              </strong>
+              <p style={{ margin: '4px 0 0 0', opacity: 0.8, fontSize: '0.95rem' }}>
+                {(text as any).language === "Switch website language to English"
+                  ? "Neste bootcamp prático de Python do básico ao avançado, dominei os fundamentos da linguagem e a programação orientada a objetos, avançando para manipulação, análise e visualização de dados com NumPy, Pandas e Matplotlib. Aprofundei-me em aplicações práticas de Inteligência Artificial — incluindo Machine Learning com Scikit-learn, redes neurais com TensorFlow e Keras, Processamento de Linguagem Natural (NLP), Visão Computacional com OpenCV e CNNs, além de IA Generativa com Transformers. Além disso, desenvolvi projetos aplicados — como chatbots, assistentes virtuais, sistemas preditivos e automações inteligentes — com foco em modularização de código e publicação de aplicações com Streamlit.."
+                  : "In this hands-on Python bootcamp—covering everything from the basics to advanced topics—I mastered the fundamentals of the language and object-oriented programming, progressing to data manipulation, analysis, and visualization using NumPy, Pandas, and Matplotlib. I delved into practical applications of Artificial Intelligence, including Machine Learning with Scikit-learn, neural networks with TensorFlow and Keras, Natural Language Processing (NLP), Computer Vision with OpenCV and CNNs, and Generative AI using Transformers. Furthermore, I developed applied projects—such as chatbots, virtual assistants, predictive systems, and intelligent automations—with a focus on code modularization and the deployment of applications using Streamlit."}
+              </p>
+            </div>
           </div>
         </div>
 
